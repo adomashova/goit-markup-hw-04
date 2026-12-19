@@ -13,8 +13,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  height: 112px;
   margin-bottom: 8px;
-  padding: 23px 0;
   border: 1px solid var(--color-light-slate);
   border-radius: 4px;
   background-color: var(--color-cloud);
